@@ -1,0 +1,53 @@
+<head>
+    <style>form {
+  width: 350px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+form input:focus {
+  border-color: #4b8df6;
+  outline: none;
+  box-shadow: 0 0 4px rgba(75, 141, 246, 0.5);
+}
+
+form button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  background: #4b8df6;
+  color: white;
+  transition: 0.25s;
+}
+
+form button:hover {
+  background: #357ae8;
+}
+</style>
+</head>
+
+<form (ngSubmit)="updateFilm()">
+<input type="text" [(ngModel)]="film.title" name="titre">
+<input type="number" [(ngModel)]="film.Annee" name="annee">
+
+<button type="submit">Modifier</button>
+</form>
+

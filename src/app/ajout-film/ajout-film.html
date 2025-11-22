@@ -1,0 +1,76 @@
+<head>
+    <style>
+        form {
+  width: 350px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: 0.2s;
+}
+
+form input:focus {
+  border-color: #4b8df6;
+  outline: none;
+  box-shadow: 0 0 4px rgba(75,141,246,0.3);
+}
+
+form button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  background: #4b8df6;
+  color: white;
+  transition: 0.25s;
+}
+
+form button:hover {
+  background: #357ae8;
+}
+
+    </style>
+</head>
+<form #formFilm="ngForm">
+<label for="titre">Titre</label>
+<input 
+    type="text" 
+    id="titre" 
+    name="titre" 
+    [(ngModel)]="nouveauFilm.title"
+    required
+>
+
+<label for="annee">Année</label>
+<input 
+    type="number" 
+    id="annee" 
+    name="annee" 
+    [(ngModel)]="nouveauFilm.Annee"
+    required
+>
+
+<button (click)="addFilm()">Ajouter</button>
+
+</form>

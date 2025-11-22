@@ -1,0 +1,24 @@
+{
+  "Films": [
+    {
+      "id": "1",
+      "title": "Titanic",
+      "Annee": 1999
+    },
+    {
+      "id": "2",
+      "title": "Avatar",
+      "Annee": 2024
+    },
+    {
+      "id": "6003",
+      "title": "Habit",
+      "Annee": 2015
+    },
+    {
+      "id": "6fec",
+      "title": "Hey",
+      "Annee": 1922
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+
+<head>
+    <style>
+    table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 15px;
+  background: #ffffff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* En-têtes */
+th {
+  background: #2b4eff;
+  color: white;
+  text-align: left;
+  padding: 12px;
+  font-weight: 600;
+}
+
+/* Lignes */
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Alternance couleurs */
+tr:nth-child(even) {
+  background: #f5f6ff;
+}
+
+/* Survol */
+tr:hover {
+  background: #e8ebff;
+  transition: 0.2s;
+}
+
+/* Boutons - si tu les remets plus tard */
+button {
+  padding: 6px 10px;
+  border: none;
+  background: #d32f2f;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b71c1c;
+}
+</style>
+</head>
+<table>
+    <tr>
+        <th>Id</th>
+        <th>Titre</th>
+        <th>Annee</th>
+        <th>Action</th>
+
+        
+    </tr>
+    <tr *ngFor="let film of tfilms">
+        <td>{{film.id}}</td>
+        <td>{{film.title}}</td>
+        <td>{{film.Annee}}</td>
+        <td><button (click)="deleteFilm(film.id)" >Supprimer</button>
+        <button  [routerLink]="['/edit-film', film.id]" style="background-color: green;">Modifier</button></td>
+    </tr>
+</table>
